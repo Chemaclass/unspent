@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-11-28
+
 ### Security
 
 - Update `symfony/filesystem` to 8.1.13 in the development lockfile to address [CVE-2026-135803](https://symfony.com/cve-2026-135803).
