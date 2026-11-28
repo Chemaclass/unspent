@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Security
+
+- Update `symfony/filesystem` to 8.1.13 in the development lockfile to address [CVE-2026-135803](https://symfony.com/cve-2026-135803).
+
+### Changed
+
+- Share contributor instructions and skills for Claude Code and Codex through agnostic-ai.
+- Update GitHub Actions used by CI, Pages, and release publishing for Node 24.
+
 ## [1.3.0] - 2026-09-25
 
 ### Added
@@ -131,7 +140,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - `SqliteLedgerRepository::insertOutputs()` pre-fetches metadata to avoid N+1 queries
 - `UnspentSet::outputIds()` optimized to avoid unnecessary array operations
 
-[Unreleased]: https://github.com/Chemaclass/unspent/compare/v1.2.0...HEAD
+[Unreleased]: https://github.com/Chemaclass/unspent/compare/v1.3.1...HEAD
+[1.3.1]: https://github.com/Chemaclass/unspent/compare/v1.3.0...v1.3.1
+[1.3.0]: https://github.com/Chemaclass/unspent/compare/v1.2.0...v1.3.0
 [1.2.0]: https://github.com/Chemaclass/unspent/compare/v1.1.0...v1.2.0
 [1.1.0]: https://github.com/Chemaclass/unspent/compare/v1.0.0...v1.1.0
 [1.0.0]: https://github.com/Chemaclass/unspent/releases/tag/v1.0.0
