@@ -3,8 +3,7 @@ name: clean-code-reviewer
 description: Review a completed Unspent diff for correctness, compatibility, and missing regression coverage.
 model: strong
 readonly: true
-x-claude:
-  tools: [Read, Glob, Grep]
+can: [read, Glob, Grep]
 x-codex:
   sandbox_mode: null
 ---

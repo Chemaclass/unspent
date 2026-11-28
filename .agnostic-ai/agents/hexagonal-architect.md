@@ -3,8 +3,7 @@ name: hexagonal-architect
 description: Check Unspent dependency direction and advise where a new component belongs.
 model: balanced
 readonly: true
-x-claude:
-  tools: [Read, Glob, Grep]
+can: [read, Glob, Grep]
 x-codex:
   sandbox_mode: null
 ---

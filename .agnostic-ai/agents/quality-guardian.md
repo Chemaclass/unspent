@@ -3,8 +3,7 @@ name: quality-guardian
 description: Run the requested Unspent quality gate and summarize failures.
 model: fast
 readonly: true
-x-claude:
-  tools: [Read, Glob, Grep, Bash]
+can: [read, Glob, Grep, shell]
 x-codex:
   sandbox_mode: null
 ---
