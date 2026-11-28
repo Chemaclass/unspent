@@ -1,0 +1,27 @@
+target: claude
+x-claude:
+    attribution:
+        commit: ""
+        pr: ""
+        sessionUrl: false
+permissions:
+    allow:
+        - shell(composer phpunit -- --filter:*)
+        - shell(composer test:unit)
+        - shell(composer test:feature)
+        - shell(composer test:fast)
+        - shell(composer check:quick)
+        - shell(composer test)
+        - shell(composer check:mutation)
+        - shell(make DOCKER=1 check-quick)
+        - shell(make DOCKER=1 test)
+        - shell(make DOCKER=1 infection)
+        - shell(docker compose run --rm php composer phpunit -- --filter:*)
+        - shell(agnostic-ai validate)
+        - shell(agnostic-ai lint --strict)
+        - shell(agnostic-ai sync)
+        - shell(agnostic-ai sync --check)
+        - shell(php -v)
+        - shell(git status:*)
+        - shell(git diff:*)
+        - shell(git log:*)

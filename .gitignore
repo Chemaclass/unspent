@@ -1,4 +1,3 @@
-.claude/settings.local.json
 .idea/
 vendor/
 .infection-cache/
@@ -9,5 +8,32 @@ lib/bashunit
 data/*.db
 *.log
 
-# Agent worktrees
-.claude/worktrees/
+# >>> agnostic-ai (managed) >>>
+# Generated paths. Edit specs, not this block. Run `agnostic-ai sync` to refresh.
+# Not committed: a fresh clone or `git worktree` lacks these until `agnostic-ai sync` runs (e.g. a post-checkout hook).
+/.agents/skills/
+/.agnostic-ai/.command-lock
+/.agnostic-ai/.sync-state
+/.agnostic-ai/local/
+/.agnostic-ai/packs/
+/.claude/.agnostic-ai-permissions.json
+/.claude/.agnostic-ai-permissions.json.bak
+/.claude/agent-memory-local/
+/.claude/agents/
+/.claude/scheduled_tasks.lock
+/.claude/scheduled_tasks.lock.bak
+/.claude/settings.json
+/.claude/settings.json.bak
+/.claude/settings.local.json
+/.claude/settings.local.json.bak
+/.claude/skills/
+/.claude/worktrees/
+/.codex/agents/
+/.codex/hooks.json
+/.codex/hooks.json.bak
+/AGENTS.md
+/AGENTS.md.bak
+/CLAUDE.md
+/CLAUDE.md.bak
+/agnostic-ai.local.yaml
+# <<< agnostic-ai (managed) <<<

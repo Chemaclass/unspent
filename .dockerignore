@@ -2,6 +2,15 @@
 .git
 .gitignore
 
+# Coding assistant configuration
+.agents/
+.agnostic-ai/
+.claude/
+.codex/
+.worktreeinclude
+agnostic-ai.yaml
+agnostic-ai.local.yaml
+
 # IDE
 .idea
 .vscode

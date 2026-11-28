@@ -1,0 +1,16 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/Chemaclass/agnostic-ai/v0.100.0/docs/schemas/config.schema.json
+version: 1
+requires: ">=0.100.0"
+builtins: [autosync]
+
+targets:
+  - claude
+  - codex
+
+models:
+  strong: {claude: opus, codex: sol, effort: high, description: Assess behavior and compatibility across a completed diff}
+  balanced: {claude: sonnet, codex: terra, effort: medium, description: Trace architecture or implement one tested behavior}
+  fast: {claude: haiku, codex: luna, effort: low, description: Run assigned checks and report the first useful failure}
+
+gitignore:
+  enabled: true

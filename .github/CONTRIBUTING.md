@@ -39,6 +39,18 @@ make shell            # Open an interactive shell in the container
 
 Run `make help` for all targets and where they will run.
 
+### Claude Code and Codex
+
+Install agnostic-ai v0.100.0 or newer. Run `agnostic-ai sync` from the repository root before opening either tool in a fresh clone or worktree. After the first sync, session-start hooks refresh the generated files. [agnostic-ai v0.100.0 release](https://github.com/Chemaclass/agnostic-ai/releases/tag/v0.100.0)
+
+In Codex, review the project's session-start hook in `/hooks`. Approve it to enable automatic sync.
+
+Cloud sessions also need `agnostic-ai sync` in their setup before they can load the project instructions.
+
+Edit the shared instructions, skills, and agents in `.agnostic-ai/`. Run `agnostic-ai lint --strict`, `agnostic-ai sync`, and `agnostic-ai sync --check` after changing them.
+
+The project preapproves routine quality checks and Git inspection in Claude Code. Both tools use their normal approval settings for other commands.
+
 ## Development Workflow (TDD)
 
 **TDD is mandatory.** Red → Green → Refactor. No production code without a failing test first.
